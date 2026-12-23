@@ -1,0 +1,13 @@
+
+{
+  "id": "/",
+  "name": "Infinite Lucidity",
+  "short_name": "Lucidity",
+  "description": "Believe in yourself. Master your mind. Transform your life.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#D4AF37",
+  "orientation": "portrait"
+}
